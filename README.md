@@ -71,7 +71,7 @@ The exponent $\omega$ describes the asymptotic number of scalar arithmetic opera
 
 ## The Riemann Hypothesis
 
-- [The extended Riemann hypothesis for Dedekind zeta functions](https://github.com/openai/math/tree/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026) — OpenAI, December 11, 2026 edition. `Preprint`. States that zeros of Dedekind zeta functions in $0 < \operatorname{Re}(s) < 1$ lie on $\operatorname{Re}(s) = 1/2$ for every number field. The rational-number field gives the classical Riemann Hypothesis.
+- [The extended Riemann hypothesis for Dedekind zeta functions](https://github.com/openai/math/tree/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026) — OpenAI, December 11, 2026 edition. `Preprint`. States that zeros of Dedekind zeta functions in $0 < \mathrm{Re}(s) < 1$ lie on $\mathrm{Re}(s) = 1/2$ for every number field. The rational-number field gives the classical Riemann Hypothesis.
 - [Family 384 in the manuscript map](https://github.com/openai/math/blob/main/CONTENTS.md#family-384) — OpenAI. `Index`. Entry point for the manuscript and associated materials.
 
 For preparation, follow the arithmetic branch above. The scope here is Dedekind zeta functions; do not infer a statement about every class of $L$-functions from this title. This list has not independently checked the proof or replayed its formal artifacts.
